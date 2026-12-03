@@ -108,6 +108,17 @@ Most of my client work lives in private repositories — **happy to share detail
   </tr>
 </table>
 
+### Open-source tools
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/ghouliaras/vscode-org-win"><b>vscode-org-win</b></a><br/>
+      A small Windows tray tool that keeps all VS Code windows in a tidy grid — automatic layout, stable order, and the whole group comes forward together.
+    </td>
+  </tr>
+</table>
+
 ## Tech Stack
 
 **Languages**<br/>
